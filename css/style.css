@@ -1,0 +1,93 @@
+body{
+    text-align: center;
+    padding: 50px;
+}
+.container-grid{
+    margin: 50px auto;
+    display: grid;
+    grid-template-columns: 1fr 2fr 1fr;
+    grid-template-rows: 1fr 2fr 1fr;
+    gap: 10px;
+}
+
+.bg-box {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: aqua;
+    padding: 10px;
+    border: 1px solid black ;
+}
+
+/* ==== template areas ===== */
+
+.container-area{
+    display: grid;
+    grid-template-areas: 
+        "header header header"
+        "profile content content"
+        "sidebar content content"
+        "sidebar comment comment"
+        "footer footer footer";
+    /* atur lebar kolom → 3 kolom */
+    grid-template-columns: 200px 1fr 1fr;
+    /* atur tinggi baris → 5 baris */
+    grid-template-rows: 60px 100px 250px 100px 60px;
+    gap: 10px;
+}
+
+.header{
+    grid-area: header;
+    background-color: pink;
+}
+.profile{
+    grid-area: profile;
+    background-color: aqua;
+}
+.sidebar{
+    grid-area: sidebar;
+    background-color: greenyellow;
+}
+.comment{
+    grid-area: comment;
+    background-color: gray;
+}
+.content{
+    grid-area: content;
+    background-color: aqua;
+}
+.footer{
+    grid-area: footer;
+    background-color: rgb(176, 176, 176);
+}
+
+.wrap-3{
+    margin-top: 50px;
+    display: grid;
+    grid-template-areas: 
+    "kiri kanan"
+    'bawah kanan'
+    /* "bawah kanan"; */;
+    gap: 10px;
+    grid-template-columns: 2fr 1fr;
+    grid-template-rows: 1fr 2fr;
+}
+.wrap-3 div{
+    padding: 10px;
+    border: 1px solid black;
+}
+
+.wrap-3 .shell{
+    grid-area: kiri;
+    background-color: aqua;
+}
+
+.wrap-3 .hero{
+    grid-area: kanan;
+    background-color: greenyellow;
+}
+
+.wrap-3 .footer {
+    grid-area: bawah;
+    background-color: red;
+}
